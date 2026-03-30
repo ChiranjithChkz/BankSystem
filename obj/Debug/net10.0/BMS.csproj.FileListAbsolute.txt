@@ -1,0 +1,14 @@
+D:\C# code\BMS\bin\Debug\net10.0\BMS.exe
+D:\C# code\BMS\bin\Debug\net10.0\BMS.deps.json
+D:\C# code\BMS\bin\Debug\net10.0\BMS.runtimeconfig.json
+D:\C# code\BMS\bin\Debug\net10.0\BMS.dll
+D:\C# code\BMS\bin\Debug\net10.0\BMS.pdb
+D:\C# code\BMS\obj\Debug\net10.0\BMS.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# code\BMS\obj\Debug\net10.0\BMS.AssemblyInfoInputs.cache
+D:\C# code\BMS\obj\Debug\net10.0\BMS.AssemblyInfo.cs
+D:\C# code\BMS\obj\Debug\net10.0\BMS.csproj.CoreCompileInputs.cache
+D:\C# code\BMS\obj\Debug\net10.0\BMS.dll
+D:\C# code\BMS\obj\Debug\net10.0\refint\BMS.dll
+D:\C# code\BMS\obj\Debug\net10.0\BMS.pdb
+D:\C# code\BMS\obj\Debug\net10.0\BMS.genruntimeconfig.cache
+D:\C# code\BMS\obj\Debug\net10.0\ref\BMS.dll
